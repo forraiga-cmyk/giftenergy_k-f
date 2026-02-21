@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+giftenergy.hu	TRUE	/	FALSE	1999999999	PHPSESSID	pqte4hctv83u5llpp901fnt912
+www.giftenergy.hu	TRUE	/	FALSE	1999999999	SameSite	Lax
+
